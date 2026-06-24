@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Osvaldeir",
+      "idade": 21
+    },
+    {
+      "id": 2,
+      "nome": "Aurelio",
+      "idade": 18
+    },
+    {
+      "id": 3,
+      "nome": "Elias",
+      "idade": 23
+    }
+  ]
+}
